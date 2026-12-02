@@ -20,4 +20,4 @@
 
 แม้ว่าข้อตกลงในการมีส่วนร่วมแปลเนื้อหานี้จะไม่ได้กำหนดให้ทางโครงการต้องยอมรับผลงานการแปลของคุณ แต่การที่คุณเข้ามามีส่วนร่วมในชุมชน win12 นั้นเป็นสิ่งที่น่ายินดีและเราขอขอบคุณสำหรับความร่วมมือของคจะไม่ได้กำหนดให้ทางโครงการต้องยอมรับผลงานการแปลของคุณุณ
 
-สำหรับความร่วมมือของคุณwin12 You may also join our [community chat](hContributeimity.com/i/nyBOr) to discuss translations.
+win12 คุณสามารถเข้าร่วม[community chat]([hContributeimity.com/i/](https://github.com/bp0983169910-cell/win12-locales/blob/main/hContributeimity.com/i/nyBOr)ของเราเพื่อพูดคุยเกี่ยวกับการแปลได้เช่นกัน
